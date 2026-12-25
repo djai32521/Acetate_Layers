@@ -1,0 +1,36 @@
+window.I18N = {
+  ko: {
+    appName: "아세테이트 레이어", vStack: "겹치기", vFan: "펼치기", v3d: "3D 테이블", demoBadge: "데모 · AI 응답은 사전 준비된 예시", apiKey: "API 키",
+    emptyT: "사진 한 장을 올려놓으세요", emptyP: "투명 필름 여러 장으로 나눠 라이트 테이블에 겹쳐 드립니다.", choose: "사진 고르기", sceneNote: "예시는 직접 그린 그림입니다", cIso: "비스듬히", cSide: "옆에서", cTop: "위에서", cSway: "시차", spacing: "간격",
+    splitT: "나누기", open: "다른 사진", reset: "한 장으로 되돌리기", aiSplit: "Gemini가 보고 나누기", autoSplit: "색과 위치로 나누기", inkSplit: "CMYK 색판", count: "나눌 장수",
+    sheetT: "레이어 표", hNo: "판", hName: "이름", hSee: "보임", hOp: "진하기", up: "위로", down: "아래로", merge: "아래와 합치기", savePng: "이 장만 PNG",
+    toolT: "손보기", tMove: "옮기기", tBox: "떼어 내기", tAdd: "더하기", tErase: "지우기", hMove: "필름을 끌어 옮깁니다. 3D에서는 끌면 테이블이 돌아갑니다.", hBox: "물체를 감싸는 상자를 그리면 새 필름으로 떼어 내고 빈자리를 메웁니다.", hAdd: "고른 필름에 원본 그림을 칠해 넣습니다.", hErase: "고른 필름에서 지우고, 그 자리를 아래 필름에 돌려줍니다.", brush: "붓 크기", fillBtn: "맨 아래 배경을 AI로 메우기 (API 키)",
+    dirT: "말로 연출하기", dirPh: "예: 등대만 진하게, 나머지는 흐리게", dirB: "적용", expT: "내보내기", xZip: "투명 PNG 묶음 (ZIP)", xOra: "OpenRaster (.ora)", xView: "지금 화면 그대로 PNG", expP: "ORA는 Krita·GIMP 같은 편집기에서 레이어가 살아 있는 채로 열리는 공개 형식입니다.",
+    foot: "사진은 이 브라우저 안에서만 처리됩니다. AI 버튼을 누를 때만 사진이 Google Gemini API로 전송되고, API 키는 localStorage에만 저장됩니다.",
+    keyTitle: "Gemini API 키 설정", keyHelp: "Google AI Studio(aistudio.google.com)의 Get API key에서 발급합니다. 키가 없어도 자동 분리·색판·떼어 내기·3D·내보내기는 모두 됩니다.", model: "모델", mNeon: "gemini-4-neon — 기본 · 빠름", mCarbon: "gemini-4-carbon — 최고 성능", mHelium: "gemini-helium — 가벼움", mCustom: "직접 입력…", cancel: "취소", save: "저장", saved: "저장했습니다",
+    bCut: "필름 자르는 중", bAsk: "Gemini가 보는 중", bFill: "배경 메우는 중", bSave: "필름 굽는 중", needKey: "이 기능은 API 키가 필요합니다", demoOnly: "데모의 AI 응답은 예시 그림에만 준비되어 있습니다", fail: "실패했습니다", badFile: "이 파일은 이미지로 열 수 없습니다", noObj: "상자 안에서 물체를 찾지 못했습니다. 조금 더 크게 그려 보세요", first: "먼저 사진을 올려 주세요", noGl: "이 브라우저에서 WebGL을 쓸 수 없어 2D로 보여 드립니다", dl: "{f} 저장", noBase: "맨 아래 필름은 지울 수 없습니다", inkEdit: "색판에서는 쓸 수 없는 도구입니다", hidden: "보이지 않는 필름입니다",
+    capL: "필름 {n}장 · {w}×{h}px · 모두 겹치면 원본과 평균 차이 {e}/255", base: "배경", photo: "원본 사진", prepared: "사전 준비된 예시 응답입니다", obj: "물체 {n}", inks: ["시안판", "마젠타판", "노랑판", "먹판"],
+    posT: "위", posM: "가운데", posB: "아래", posL: "왼쪽", posR: "오른쪽", white: "흰색", black: "검정", gray: "회색", teal: "청록", blue: "파랑", purple: "보라", pink: "분홍", red: "빨강", orange: "주황", yellow: "노랑", green: "초록",
+    chips: ["맨 앞 필름은 숨기고 시차로 보여 줘", "주인공만 진하게, 나머지는 흐리게", "넓게 벌려서 옆에서 보여 줘"], langName: "한국어",
+  },
+  en: {
+    appName: "Acetate Layers", vStack: "Stack", vFan: "Spread", v3d: "3D table", demoBadge: "Demo · AI replies are pre-made examples", apiKey: "API key",
+    emptyT: "Lay a photo on the table", emptyP: "It gets cut into transparent films you can stack on a light table.", choose: "Choose a photo", sceneNote: "The examples are original drawings", cIso: "Angle", cSide: "Side", cTop: "Top", cSway: "Parallax", spacing: "Spacing",
+    splitT: "Split", open: "Another photo", reset: "Back to one sheet", aiSplit: "Let Gemini split it", autoSplit: "By colour and place", inkSplit: "CMYK plates", count: "Films",
+    sheetT: "Layer sheet", hNo: "Film", hName: "Name", hSee: "Show", hOp: "Opacity", up: "Raise", down: "Lower", merge: "Merge down", savePng: "This film PNG",
+    toolT: "Touch up", tMove: "Move", tBox: "Lift out", tAdd: "Add", tErase: "Erase", hMove: "Drag a film to move it. In 3D, drag to orbit the table.", hBox: "Draw a box around an object to lift it onto a new film and fill the gap.", hAdd: "Paint the original picture into the selected film.", hErase: "Erase from the selected film and give that spot back to the film below.", brush: "Brush", fillBtn: "Fill the bottom background with AI (key)",
+    dirT: "Direct it in words", dirPh: "e.g. keep the lighthouse, fade the rest", dirB: "Apply", expT: "Export", xZip: "Transparent PNGs (ZIP)", xOra: "OpenRaster (.ora)", xView: "PNG of this view", expP: "ORA is an open format that keeps layers editable in apps such as Krita and GIMP.",
+    foot: "Photos are processed in this browser only. A photo is sent to the Google Gemini API only when you press an AI button, and your API key stays in localStorage.",
+    keyTitle: "Gemini API key", keyHelp: "Create one at Google AI Studio (aistudio.google.com) → Get API key. Auto split, plates, lift-out, 3D and export all work without a key.", model: "Model", mNeon: "gemini-4-neon — default, fast", mCarbon: "gemini-4-carbon — best quality", mHelium: "gemini-helium — light", mCustom: "Custom…", cancel: "Cancel", save: "Save", saved: "Saved",
+    bCut: "Cutting films", bAsk: "Gemini is looking", bFill: "Filling background", bSave: "Rendering films", needKey: "This feature needs an API key", demoOnly: "Demo AI replies exist only for the example drawings", fail: "Failed", badFile: "This file can't be opened as an image", noObj: "No object found in that box. Try a slightly bigger one", first: "Add a photo first", noGl: "WebGL is unavailable here, so you're seeing 2D", dl: "Saved {f}", noBase: "The bottom film can't be erased", inkEdit: "That tool doesn't work on colour plates", hidden: "That film is hidden",
+    capL: "{n} films · {w}×{h}px · stacked, they differ from the photo by {e}/255 on average", base: "Background", photo: "Photo", prepared: "Pre-made example reply", obj: "Object {n}", inks: ["Cyan plate", "Magenta plate", "Yellow plate", "Black plate"],
+    posT: "top", posM: "middle", posB: "bottom", posL: "left", posR: "right", white: "White", black: "Black", gray: "Gray", teal: "Teal", blue: "Blue", purple: "Purple", pink: "Pink", red: "Red", orange: "Orange", yellow: "Yellow", green: "Green",
+    chips: ["Hide the front film and show parallax", "Keep only the main subject solid, fade the rest", "Pull them wide apart and show the side"], langName: "English",
+  },
+};
+/* 데모 모드용 — 미리 만들어 둔 레이어 계획(실제 Gemini 응답과 같은 정보: 이름, 상자, 먼 것부터) */
+window.DEMO_PLAN = {
+  harbor: { baseKo: "하늘과 바다", baseEn: "Sky and sea", ko: "먼 해부터 앞 풀숲까지 여섯 겹이면 깊이가 살아나요. 등대는 절벽에서 떼어 따로 움직일 수 있게 했습니다.", en: "Six films from the far sun to the near grass give it depth. The lighthouse comes off its cliff so you can move it.", layers: [["지는 해", "Setting sun", [0.21, 0.26, 0.375, 0.49]], ["돛단배", "Sailboat", [0.35, 0.4, 0.56, 0.82]], ["절벽", "Cliff", [0.6, 0.62, 1, 1]], ["등대", "Lighthouse", [0.72, 0.1, 0.9, 0.73]], ["앞 풀숲", "Front grass", [0, 0.79, 0.57, 1]]] },
+  camp: { baseKo: "밤하늘과 숲", baseEn: "Night sky and woods", ko: "텐트와 모닥불을 따로 떼면 불빛만 켜고 끌 수 있어요. 양옆 나무는 액자처럼 맨 앞에 뒀습니다.", en: "With tent and fire apart you can switch the glow on its own. The side trees frame the front.", layers: [["보름달", "Full moon", [0.71, 0.09, 0.84, 0.29]], ["텐트", "Tent", [0.2, 0.47, 0.622, 0.875]], ["모닥불", "Campfire", [0.66, 0.68, 0.81, 0.92]], ["왼쪽 나무", "Left tree", [0, 0.12, 0.2, 1]], ["오른쪽 나무", "Right tree", [0.86, 0.26, 1, 1]]] },
+  table: { baseKo: "벽과 식탁", baseEn: "Wall and table", ko: "물건마다 한 장씩 나눠서 자리를 옮기거나 순서를 바꿔 보기 좋아요.", en: "One film per object, so you can shuffle positions and order.", layers: [["창문", "Window", [0.05, 0.06, 0.375, 0.55]], ["꽃병", "Flower vase", [0.4, 0.1, 0.65, 0.83]], ["노란 주전자", "Yellow kettle", [0.61, 0.52, 0.985, 0.87]], ["사과", "Apple", [0.1, 0.66, 0.25, 0.94]], ["귤", "Tangerine", [0.23, 0.76, 0.36, 0.96]]] },
+};
